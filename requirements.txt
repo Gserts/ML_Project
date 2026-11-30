@@ -1,0 +1,13 @@
+# 运行 data_preprocessing.ipynb 所需的最小依赖
+# 安装: pip install -r requirements.txt
+# 版本下限为作者测试通过的版本(Python 3.12 / Windows)
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+matplotlib>=3.8
+tqdm>=4.66
+
+# 运行 notebook 本身
+ipykernel>=6.29
+jupyterlab>=4.0
