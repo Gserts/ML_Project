@@ -12,7 +12,7 @@ Deadline: 04/12/2026
   - test.csv
   - train_demogrphics.csv
   - train.csv
-  - data_preprocess.py
+  - data_preprocess.ipynb
   - model
   - runs
   - results
@@ -24,7 +24,7 @@ Deadline: 04/12/2026
   Download Website: https://www.kaggle.com/competitions/cmi-detect-behavior-with-sensor-data/overview \
   Extract the .zip data directly into ./ml
   
-  Data preprocessing please use ./ml/data_preprocessing.py
+  Data preprocessing please use ./ml/data_preprocessing.ipynb
   
 ## 2. Model
 ## 3.
