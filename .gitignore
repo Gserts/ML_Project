@@ -1,0 +1,18 @@
+﻿# 数据集(来自 Kaggle,体积大且受比赛协议限制,不上传)
+*.csv
+!cache/train_meta_*.csv
+
+# 预处理缓存(可由 notebook 重新生成;单文件 >50MB)
+cache/*.npz
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+
+# 密钥 / 系统文件
+kaggle.json
+.DS_Store
+Thumbs.db
