@@ -1,0 +1,32 @@
+{
+  "raw_mlp": {
+    "full_hf1": 0.7531,
+    "macro_f1": 0.5307,
+    "imu_hf1": 0.6677,
+    "mean_hf1": 0.7104
+  },
+  "raw_1d_secnn": {
+    "full_hf1": 0.8042,
+    "macro_f1": 0.6224,
+    "imu_hf1": 0.7166,
+    "mean_hf1": 0.7604
+  },
+  "raw_cnn_bilstm_trans": {
+    "full_hf1": 0.7765,
+    "macro_f1": 0.5702,
+    "imu_hf1": 0.7011,
+    "mean_hf1": 0.7388
+  },
+  "raw_dilated_aspp": {
+    "full_hf1": 0.8058,
+    "macro_f1": 0.6236,
+    "imu_hf1": 0.7306,
+    "mean_hf1": 0.7682
+  },
+  "raw_cnn_bigru": {
+    "full_hf1": 0.7863,
+    "macro_f1": 0.5857,
+    "imu_hf1": 0.7205,
+    "mean_hf1": 0.7534
+  }
+}

@@ -2,8 +2,18 @@
 *.csv
 !cache/train_meta_*.csv
 
-# 预处理缓存(可由 notebook 重新生成;单文件 >50MB)
+# 预处理缓存与大权重/日志(可由脚本重新生成)
 cache/*.npz
+cmi_cache/
+runs/
+kaggle_bundle*/
+kaggle_*bundle/
+*.pth
+*.pt
+*.npy
+*.npz
+*.zip
+*.tgz
 
 # Python / Jupyter
 __pycache__/
